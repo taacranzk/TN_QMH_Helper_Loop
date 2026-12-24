@@ -13,8 +13,8 @@ LabVIEWバージョン
 
 本ソースコードでは、LabVIEWのQMHテンプレートに含まれる Message Queue.lvlib を使用します。実際に使用しているのは、ライブラリ内の以下の2ファイルです。
 
-Message Cluster.ctl
-Enqueue Message (Single).vi
+- Message Cluster.ctl
+- Enqueue Message (Single).vi
 
 これらのファイルは本ソースコードには含まれていないため、ユーザーの環境で用意する必要があります。
 
@@ -24,8 +24,8 @@ Enqueue Message (Single).vi
 
 本ソースコードではDQMHのコードを使用します。本ソースコードにはDQMHは含まれていないため、下記リンクからダウンロードしてください。
 
-DQMHリンク：https://www.vipm.io/package/delacor_lib_dqmh_toolkit/
-DQMHとは：https://dqmh.org/
+- DQMHリンク：https://www.vipm.io/package/delacor_lib_dqmh_toolkit/
+- DQMHとは：https://dqmh.org/
 
 
 ### 使い方
